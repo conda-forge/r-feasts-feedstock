@@ -3,7 +3,7 @@
 
 package:
   name: r-feasts
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4d85699fd0d2501ba7ad7f781b0e50ddf04dd31d8e8fe6e896664c08ebdbc063
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
